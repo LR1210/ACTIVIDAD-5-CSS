@@ -1,0 +1,40 @@
+/* =====================================
+   🚨 COMPONENTE: ALERTAS
+   ===================================== */
+
+.alert {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-md);
+  font-size: 0.95rem;
+}
+
+/* Estados */
+.alert--success {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.alert--warning {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.alert--error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* =====================================
+   🏷 COMPONENTE: BADGES
+   ===================================== */
+
+.badge {
+  display: inline-block;
+  padding: 0.25em 0.6em;
+  font-size: 0.75rem;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+/* E*

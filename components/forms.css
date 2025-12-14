@@ -1,0 +1,46 @@
+/* =====================================
+   📝 COMPONENTE: FORMULARIOS
+   ===================================== */
+
+/* Grupo de campo */
+.form-group {
+  margin-bottom: var(--space-md);
+}
+
+/* Label */
+.form-label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  font-weight: 500;
+}
+
+/* Inputs */
+.form-input,
+.form-select {
+  width: 100%;
+  padding: var(--space-sm);
+  border-radius: var(--radius-sm);
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  transition: var(--transition-base);
+}
+
+/* Focus accesible */
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Checkbox */
+.form-checkbox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* Estados de error (opcional) */
+.form-input--error {
+  border-color: var(--color-danger);
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>UI Library Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Estilos base -->
+  <link rel="stylesheet" href="styles/variables.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+
+  <!-- Componentes -->
+  <link rel="stylesheet" href="components/buttons.css">
+  <link rel="stylesheet" href="components/cards.css">
+  <link rel="stylesheet" href="components/forms.css">
+  <link rel="stylesheet" href="components/navbar.css">
+  <link rel="stylesheet" href="components/modal.css">
+  <link rel="stylesheet" href="components/alerts.css">
+  <link rel="stylesheet" href="components/tabs.css">
+  <link rel="stylesheet" href="components/accordion.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar__brand">UI Library</div>
+    <div class="navbar__menu">
+      <a href="#" class="navbar__link">Inicio</a>
+      <a href="#" class="navbar__link">Componentes</a>
+      <a href="#" class="navbar__link">Contacto</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- BOTONES -->
+    <section>
+      <h2>Botones</h2>
+      <button class="btn btn--primary">Primario</button>
+      <button class="btn btn--secondary">Secundario</button>
+      <button class="btn" disabled>Deshabilitado</button>
+    </section>
+
+    <!-- TARJETAS -->
+    <section>
+      <h2>Tarjetas</h2>
+      <div class="card">
+        <h3 class="card__title">Tarjeta</h3>
+        <p>Ejemplo de tarjeta reutilizable.</p>
+      </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section>
+      <h2>Formulario</h2>
+      <form class="form">
+        <input type="text" class="form__input" placeholder="Nombre">
+        <select class="form__select">
+          <option>Opción 1</option>
+          <option>Opción 2</option>
+        </select>
+        <button class="btn btn--primary">Enviar</button>
+      </form>
+    </section>
+
+    <!-- MODAL -->
+    <section>
+      <h2>Modal</h2>
+      <button class="btn btn--primary" onclick="openModal()">Abrir Modal</button>
+    </section>
+
+    <div class="modal">
+      <div class="modal__content">
+        <h3 class="modal__title">Modal de ejemplo</h3>
+        <p>Este es un modal reutilizable.</p>
+        <button class="btn btn--secondary" onclick="closeModal()">Cerrar</button>
+      </div>
+    </div>
+
+    <!-- ALERTAS -->
+    <section>
+      <h2>Alertas</h2>
+      <div class="alert alert--success">✔ Éxito</div>
+      <div class="alert alert--warning">⚠ Advertencia</div>
+      <div class="alert alert--error">✖ Error</div>
+    </section>
+
+    <!-- BADGES -->
+    <section>
+      <h2>Badges</h2>
+      <span class="badge badge--primary">Nuevo</span>
+      <span class="badge badge--secondary">Beta</span>
+    </section>
+
+    <!-- TABS -->
+    <section>
+      <h2>Tabs</h2>
+      <div class="tabs">
+        <div class="tabs__header">
+          <button class="tabs__button tabs__button--active" onclick="openTab(0)">Tab 1</button>
+          <button class="tabs__button" onclick="openTab(1)">Tab 2</button>
+          <button class="tabs__button" onclick="openTab(2)">Tab 3</button>
+        </div>
+
+        <div class="tabs__content tabs__content--active">Contenido Tab 1</div>
+        <div class="tabs__content">Contenido Tab 2</div>
+        <div class="tabs__content">Contenido Tab 3</div>
+      </div>
+    </section>
+
+    <!-- ACCORDION -->
+    <section>
+      <h2>Acordeón</h2>
+
+      <div class="accordion">
+        <button class="accordion__header" onclick="toggleAccordion(0)">
+          Sección 1
+        </button>
+        <div class="accordion__content">
+          <p>Contenido de la sección 1.</p>
+        </div>
+
+        <button class="accordion__header" onclick="toggleAccordion(1)">
+          Sección 2
+        </button>
+        <div class="accordion__content">
+          <p>Contenido de la sección 2.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- JS -->
+  <script src="js/components.js"></script>
+</body>
+</html>

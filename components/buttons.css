@@ -1,0 +1,46 @@
+/* =====================================
+   🔘 COMPONENTE: BOTONES
+   ===================================== */
+
+/* Bloque base */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+
+  font-size: 1rem;
+  font-weight: 500;
+
+  transition: var(--transition-base);
+}
+
+/* Modificadores */
+.btn--primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn--secondary {
+  background-color: var(--color-secondary);
+  color: white;
+}
+
+/* Estados */
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:disabled,
+.btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}

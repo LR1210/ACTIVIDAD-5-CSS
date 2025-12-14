@@ -1,0 +1,36 @@
+/* =====================================
+   🧰 CLASES UTILITARIAS
+   ===================================== */
+
+/* Márgenes */
+.u-mt-xs { margin-top: var(--space-xs); }
+.u-mt-sm { margin-top: var(--space-sm); }
+.u-mt-md { margin-top: var(--space-md); }
+.u-mt-lg { margin-top: var(--space-lg); }
+
+/* Centrados */
+.u-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Layouts */
+.u-flex {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.u-grid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.u-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Texto */
+.u-text-center {
+  text-align: center;
+}

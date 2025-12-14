@@ -1,0 +1,37 @@
+/* =====================================
+   🃏 COMPONENTE: TARJETAS (CARDS)
+   ===================================== */
+
+/* Bloque base */
+.card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-md);
+
+  max-width: 320px;
+  transition: var(--transition-base);
+}
+
+/* Hover elegante */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Elementos internos */
+.card__title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+.card__text {
+  font-size: 0.95rem;
+}
+
+/* Modificador opcional */
+.card--center {
+  text-align: center;
+}
+

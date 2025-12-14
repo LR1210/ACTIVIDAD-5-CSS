@@ -1,0 +1,52 @@
+/* =====================================
+   🧭 COMPONENTE: NAVBAR RESPONSIVO
+   ===================================== */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: var(--space-md);
+  background-color: var(--color-primary);
+  color: white;
+}
+
+/* Logo o título */
+.navbar__brand {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Menú */
+.navbar__menu {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.navbar__link {
+  opacity: 0.9;
+  transition: var(--transition-base);
+}
+
+.navbar__link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* =====================
+   📱 RESPONSIVE
+   ===================== */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+  }
+
+  .navbar__menu {
+    flex-direction: column;
+    width: 100%;
+  }
+}

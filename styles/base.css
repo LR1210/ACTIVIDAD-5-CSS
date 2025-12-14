@@ -1,0 +1,65 @@
+/* =====================================
+   🔄 RESET BÁSICO
+   ===================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* =====================================
+   🌐 ESTILOS GENERALES
+   ===================================== */
+
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: var(--font-base);
+  font-size: var(--font-size-base);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+/* =====================================
+   ✍ TIPOGRAFÍA
+   ===================================== */
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+p {
+  margin-bottom: var(--space-sm);
+}
+
+/* =====================================
+   🔗 ENLACES Y BOTONES
+   ===================================== */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* =====================================
+   ♿ ACCESIBILIDAD
+   ===================================== */
+
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}

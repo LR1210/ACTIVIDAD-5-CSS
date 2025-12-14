@@ -1,0 +1,46 @@
+/* =====================================
+   💬 COMPONENTE: MODAL
+   ===================================== */
+
+.modal {
+  position: fixed;
+  inset: 0;
+
+  background-color: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  pointer-events: none;
+
+  transition: opacity var(--transition-base);
+}
+
+/* Modal activo */
+.modal--active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Contenido */
+.modal__content {
+  background-color: var(--color-surface);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  max-width: 400px;
+  width: 90%;
+}
+
+/* Encabezado */
+.modal__title {
+  font-size: 1.2rem;
+  margin-bottom: var(--space-sm);
+}
+
+/* Cerrar */
+.modal__close {
+  margin-top: var(--space-md);
+}

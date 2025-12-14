@@ -1,0 +1,33 @@
+/* =====================================
+   📂 COMPONENTE: ACCORDION
+   ===================================== */
+
+.accordion {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.accordion__header {
+  width: 100%;
+  text-align: left;
+  padding: var(--space-md);
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.accordion__header:hover {
+  background-color: #1d4ed8;
+}
+
+.accordion__content {
+  display: none;
+  padding: var(--space-md);
+  background-color: var(--color-surface);
+}
+
+.accordion__content--active {
+  display: block;
+}
